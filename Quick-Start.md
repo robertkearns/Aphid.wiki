@@ -31,7 +31,7 @@ results = Aphid.findall(twitter_json, ['text', 'title', 'description'])
 ### ```Aphid.sub(iterable, searchfor, new, max_=0, searchtype='key', **kwargs)```:
 The ```sub``` function goes through and replaces values based on a specified key or value. ```new``` represents the text that will be replacing the old. As a trivial example lets go back to the first one and replace all ****text**** keys with ```'This is a modified value'```
 #### *Note: ```sub``` changes the original file and returns None.
-#### **Note: The real power of ```sub``` comes from [subclassing the](facebook.com) ```on_match``` method.
+#### **Note: The real power of ```sub``` comes from [subclassing the](https://github.com/robertkearns/Aphid/wiki/Added-Functionality) ```on_match``` method.
 ```python
 Aphid.sub(twitter_json, 'text', 'this is a modified value')
 ```
