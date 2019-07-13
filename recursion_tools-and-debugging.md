@@ -42,11 +42,12 @@ Current Iterable: {'key': 1}
 
   key            1
 __________MATCH__________
-{3:4,'random':'thing', 'key': 1}
+{'key': 1, 3:4,'random':'thing'}
 
 <-------   Leaving stack level. Entering 3
 
-Current Iterable: {'key': 1}
+Current Iterable: {'key': 1, 3:4,'random':'thing'}
+
 
 ------->   Entering stack level 4
 
