@@ -19,7 +19,7 @@ result = Aphid.search(twitter_json, 'quoted_status`)
 ('quoted_status', {'text': 'original message', 'user': {'screen_name': 'OriginalTweeter'}, 'place': {}, 'entities': {}, 'extended_entities': {}})
 ```
 
-### ```Aphid.findall(iterable, searchfor, max_=0, searchtype='key', **kwargs)```:
+___ ### ```Aphid.findall(iterable, searchfor, max_=0, searchtype='key', **kwargs)```:
 Finds all results and returns as a list of tuples```[(key, value), (key, value)].```  ```max_``` is an optional keyword to limit the number of results found and defaults to 0. To find all text and title blocks:
 ```python
 results = Aphid.findall(twitter_json, ['text', 'title', 'description'])
