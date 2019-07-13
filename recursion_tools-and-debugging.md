@@ -42,7 +42,7 @@ Current Iterable: {'key': 1}
 
   key            1
 __________MATCH__________
-{'key': 1}
+{3:4,'random':'thing', 'key': 1}
 
 <-------   Leaving stack level. Entering 3
 
