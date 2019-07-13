@@ -52,7 +52,7 @@ results = Aphid.find_paths(twitter_json, 'title', max_=1)
 >>>results
 [['entities', 'urls', 0, 'unwound', 'title']]
 ```
-### ```Aphid.find_attribute_path(cls, searchfor, max_=0, searchtype='key', **kwargs)```:
+#### ```Aphid.find_attribute_path(cls, searchfor, max_=0, searchtype='key', **kwargs)```:
 The ```find_attribute_path``` is just like the ```find_paths``` function except it works with nested classes. We want to get the ****date**** attributes inside a requests response, but it is nested within multiple classes.
 ```python
 resp = requests.get('https://github.com/robertkearns/Aphid')
