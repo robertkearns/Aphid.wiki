@@ -7,7 +7,7 @@ Is a context manager that counts the depth of the current stack. Its purpose is 
 
 #### ```Debugger()```:
 
-All functions and classes in the ****Aphid**** library have a debug mode. This project is still in the early stages, and when dealing with many loops things can happen. To make diagnosing problems easier ```debug=True``` can be added to any command. When the Debugger is enabled the ```on_match```, ```recursive```, ```recursive_path```, and ```recursive_class``` methods are decorated with the ```recursion_tools.Debugger```. This prints in real time what is happening. The order or calls is:
+All functions and classes in the ****Aphid**** library have a debug mode. This project is still in the early stages, and when dealing with many loops; with different types, things can become a bit unpredictable. To make diagnosing problems easier ```debug=True``` can be added to any command. When the Debugger is enabled the ```on_match```, ```recursive```, ```recursive_path```, and ```recursive_class``` methods are decorated with the ```recursion_tools.Debugger```. This prints in real time what is happening. The order or calls is:
 * 1. Class is instantiated and the methods are decorated with the Debugger.
 * 2. ```Stack()``` object is created and reference given to the ```StackTracker```
 * 3. Every time a new loop is started the tracker prints ```'\n------->   Entering stack level {}\n'.format(self.stack.stacksize)```
