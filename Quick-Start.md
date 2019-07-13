@@ -1,4 +1,6 @@
 
+***
+
 # Quick Start:
 These examples use a trivial json response from the twitter API, located [here](https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json.html#quotetweet)
 ```python
@@ -64,10 +66,6 @@ Now we see where it resides and if we call:
 >>>resp.headers._store['date']
 ('Date', 'Sat, 13 Jul 2019 12:54:55 GMT')
 ```
-
-
-
-***
 
 
 ***
