@@ -75,7 +75,7 @@ chain = {'optionChain': [{'expiryDate': '2019-07-19T00:00:00.000000-04:00', 'des
           {'expiryDate': '2019-07-26T00:00:00.000000-04:00', 'description': 'BANK OF MONTREAL'}]}
 ```
 ```python
-from Aphid.Objects import Findall
+from Aphid.objects import Findall
 import ISO
 
 class ReplaceDates(Findall):
