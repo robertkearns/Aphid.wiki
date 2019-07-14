@@ -62,7 +62,7 @@ results = Aphid.find_attribute_path(resp, 'date')
 >>>results
 [['headers', '_store', 'date'], ['raw', 'headers', '_container', 'date']]
 ```
-Now we see where it resides and if we call:
+Now we see where it resides, and if we call:
 ```python
 >>>resp.headers._store['date']
 ('Date', 'Sat, 13 Jul 2019 12:54:55 GMT')
