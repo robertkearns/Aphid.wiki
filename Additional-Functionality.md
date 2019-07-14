@@ -58,7 +58,7 @@ All calls are able to take more than just a string.
                    ```
                    Now we have successfully mapped the location, instead of crashing the interpreter with a massive data set.   
 * #### ```debug=False```:
-    * If enabled, launches the [Debugger](none)
+    * If enabled, launches the [Debugger](https://github.com/robertkearns/Aphid/wiki/Recursion-tools#debugger)
     
        
 # Subclassing
